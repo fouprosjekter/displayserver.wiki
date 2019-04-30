@@ -6,7 +6,7 @@ Dette prosjektet er ment som en Java implementasjon av en display server med fok
 
 ## FoU mål
 
-Svært lite systemprgramvare på Linux/Unix skrives i Java eller C#. Dette er ikke optimalt siden det er store fordeler og nesten ingen ulemper ved dette:
+Svært lite systemprogramvare på Linux/Unix skrives i Java eller C#. Dette er ikke optimalt siden det er store fordeler og nesten ingen ulemper ved dette:
 
  - ingen peker-relaterte sikkerhets problemer slik som buffer overruns og dangling references.
  - langt færre minnelekasjer, Java har garbage collection.
