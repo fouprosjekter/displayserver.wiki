@@ -27,8 +27,8 @@ Det er også en målsetning å lære meg grafiske systemer, hva som skjer mellom
  - skjønne offscreen buffering.
  - lære Cairo grafikk-APIet.
  - skjønne hvordan buffere på grafikk-kort håndteres og hvordan dette er eksponert via eksisterende APIer til Linux-kjernen.
- - Skjønne hvordan input events propageres fra Linux kjernen.
- - Lære Java nio APIet.
+ - skjønne hvordan input events propageres fra Linux kjernen.
+ - lære Java nio APIet.
  - mulig optimalisering via OpenGL
  
 I tillegg hadde det vært morsomt om kunne transpilere kildekoden til Javascript slik at en kan kjøre hele X serveren i en 
@@ -36,11 +36,11 @@ nettleser og så gjøre kommunikasjon via websockets, det mapper ganske bra over
 
 ## Kanskje-mål
  - basis tegneoperasjoner for støtte legacy modusene i X Core protokollen (software rendering siden grafikkmodusene der ikke stemmer overens med hva en finner i grafikk-kort).
- - På lang sikt, kanskje implementere wayland-protokollen i samme displayserver slik at en kan benytte window managere som ikke har blitt portet til wayland med applikasjoner som snakker over wayland protokollen. Slik som det er i dag så er ikke dette mulig.
+ - på lang sikt, kanskje implementere wayland-protokollen i samme displayserver slik at en kan benytte window managere som ikke har blitt portet til wayland med applikasjoner som snakker over wayland protokollen. Slik som det er i dag så er ikke dette mulig.
 
 ## Ikke-mål
- - Implementere de mest obskure funksjonalitetene i X-protokollen.
- - Støtte alle X extensions, men kunne gjerne støttet XRender som har tegneoperasjoner som kan benyttes av moderne GUI toolkit (om kun X Core er tilgjengelig så vil GTK rendre på applikasjonen med Cairo og så gjøre GetImage/PutImage for å kopiere over, noe som medfører mye datakopiering).
+ - implementere de mest obskure funksjonalitetene i X-protokollen.
+ - støtte alle X extensions, men kunne gjerne støttet XRender som har tegneoperasjoner som kan benyttes av moderne GUI toolkit (om kun X Core er tilgjengelig så vil GTK rendre på applikasjonen med Cairo og så gjøre GetImage/PutImage for å kopiere over, noe som medfører mye datakopiering).
  
 # Status
 
