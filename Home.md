@@ -94,4 +94,4 @@ Det er datamodell på plass for å håndtere display modes, multiple skjermer os
 
 Implementert etter [spesifikasjonen](https://www.x.org/releases/X11R7.7/doc/xproto/x11protocol.html), så bare testet applikasjoner og fikset bugs på serversiden inntil fungerer. Bugs er stort sett feil i enkoding og dekoding av meldinger siden dette er en binær protokoll hvor en må implementere enkoding og dekoding selv, ofte er feil byte order problemet.
 
-Kode er skrevet med tanke på mest mulig testbarhet via unittester, med interfaces for grafifikkdrivere og andre eksterne avhengigheter som en kan da benytte seg av mock-rammeverk (Mockito) for å teste. Har tester for en del, nå som strukturen er på plass.
+Kode er skrevet med tanke på mest mulig testbarhet via unittester, med interfaces for grafikkdrivere og andre eksterne avhengigheter som en kan da benytte seg av mock-rammeverk (Mockito) for å teste. Har tester for en del, nå som strukturen er på plass.
