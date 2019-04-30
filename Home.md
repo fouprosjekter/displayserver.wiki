@@ -65,7 +65,7 @@ Rendring og event-håndtering skjer mot eksisterende x.org server, dvs åpner et
 
 Displayserveren anvender Java NIO, dvs at den har en asynkron event-løkke hvor den i en og samme tråd gjør select() på alle connections og så leser inn i ByteBuffer og parser derifra om er en komplett melding (X protokollen har meldingslengde i en av første bytesene i alle meldinger).
 
-Er lagd en generisk server for dette som tar seg av alle detaljene slik at brukeren kun trenger sende inn et objekt med metoder for å sjekke om noe er en komplett melding og en metode for å dekode og prosessere meldingen, serveren tar seg av å lese inn i bytebuffer inntil en komplett melding er tilgjengelig og også tar seg av alt av ByteBuffer håndtering før og etter dekoding av innkommende meldinger. Skriving er også håndtert asynkront, dvs. en anvender-supplert metode kalles når det er tilgjengelig kapasitet for skriving til en socket.
+Er lagd en generisk server for dette som tar seg av alle detaljene slik at brukeren kun trenger sende inn et objekt med metoder for å sjekke om noe er en komplett melding og en metode for å dekode og prosessere meldingen, serveren tar seg av å lese inn i ByteBuffer inntil en komplett melding er tilgjengelig og også tar seg av alt av ByteBuffer håndtering før og etter dekoding av innkommende meldinger. Skriving er også håndtert asynkront, dvs. en anvender-supplert metode kalles når det er tilgjengelig kapasitet for skriving til en socket.
 
 Siden async server modulen er generisk kunne den også benyttes til servere for andre protokoller slik som en webserver. Nginx benytter seg av asynkron I/O på samme måte men har antakelig en threadpool i tillegg for maks utnyttelse av CPU-kapasitet.
 
