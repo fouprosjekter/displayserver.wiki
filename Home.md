@@ -45,7 +45,7 @@ nettleser og så gjøre kommunikasjon via websockets, det mapper ganske bra over
 # Status
 
 Har en implementasjon som kan kjøre GTK applikasjoner noenlunde knirkefritt og også starte noen få legacy applikasjoner (de som bruker Xt, Athena og andre eldre widget toolkits).
-GTK applikasjoner er enklere å støtte siden når ikke har XRender extension implementert så bruker de mest GetImage/PutImage og har ikke
+GTK applikasjoner er enklere å støtte siden når ikke har XRender extension implementert så bruker de mest GetImage/PutImage.
 
 Har unit-testet kode for å håndtere layering av vinduer men ikke implementert alt som trengs.
 En del unit-tester for semantikken i X Core protokollen, er en god del corner cases med hvilke events som rapporteres tilbake til applikasjonene og passer bra for å unit-teste siden er fort at brekker denne funksjonaliteten.
@@ -59,7 +59,7 @@ Rendring og event-håndtering skjer mot eksisterende x.org server, dvs åpner et
 
  - mest mulig av koden er helt uavhengig av X Core protokollen eller X generelt. Layering av vinduer er helt generelle algoritmer som kan modulariseres og gjenbrukes i andre prosjekter, f.eks en browsermotor. Tilsvarende for buffer management, datamodell for å støtte multiple skjermer og vise vindu over flere av disse osv.
  - punktet ovenfor gjør det også mulig en gang i fremtiden å legge til wayland støtte med en delt datamodell med X Core protokollen.
- - kjøre alt sammen på en enkelt tråd ved å bruke Java nio for en asynkron IO implementasjon. Forenkler koden og reduserer risikoen for synkroniserinsrelaterte problemer.
+ - kjøre alt sammen på en enkelt tråd ved å bruke Java nio for en asynkron IO implementasjon. Forenkler koden og reduserer risikoen for synkroniseringsrelaterte problemer.
 
 ## NIO
 
