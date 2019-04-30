@@ -75,7 +75,7 @@ For en display server behøvs bare en tråd, brukeren oppdaterer som regel bare 
 
 X Core (og X Render extesion, om implementerer denne) har basis kall for tegneoperasjoner, slik som tegning av linjer, rektangler, ellipser med mer.
 
-### Tegneopearsjoner i copy modus
+### Tegneoperasjoner i copy modus
 
 For X Core operasjoner som er copy-modus (dvs. fargen i framebuffer eller offscreen buffer erstattes helt med fargen i graphics contexten det tegnes med) så er dette støttet av de fleste grafikkkort og biblioteker.
 Her har jeg valgt å benytte meg av [Cairo biblioteket](https://www.cairographics.org/). Dette biblioteket benyttes ofte av applikasjoner, og av widget rammeverk som GTK men burde også kunne benyttes på serversiden. Dette gir da en abstraksjon for tegning som muliggjør å f.eks bytte til OpenGL ES for aksellerert rendering, Cairo har allerede støtte for dette som en av mange mulige "devices" den kan rendre til.
